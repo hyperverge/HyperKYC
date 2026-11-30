@@ -647,7 +647,7 @@ SWIFT_CLASS("_TtC8HyperKYC14HyperKycConfig")
 @interface HyperKycConfig : NSObject
 - (nonnull instancetype)init SWIFT_UNAVAILABLE;
 + (nonnull instancetype)new SWIFT_UNAVAILABLE_MSG("-init is unavailable");
-- (nonnull instancetype)initWithAppId:(NSString * _Nonnull)appId appKey:(NSString * _Nonnull)appKey workflowId:(NSString * _Nonnull)workflowId transactionId:(NSString * _Nonnull)transactionId OBJC_DESIGNATED_INITIALIZER;
+- (nonnull instancetype)initWithAppId:(NSString * _Nonnull)appId appKey:(NSString * _Nonnull)appKey workflowId:(NSString * _Nonnull)workflowId transactionId:(NSString * _Nonnull)transactionId OBJC_DESIGNATED_INITIALIZER SWIFT_DEPRECATED_MSG("Launching with appId and appKey is deprecated. Use init(accessToken:workflowId:transactionId:) or init(accessToken:) instead.");
 - (nonnull instancetype)initWithAccessToken:(NSString * _Nonnull)accessToken workflowId:(NSString * _Nonnull)workflowId transactionId:(NSString * _Nonnull)transactionId OBJC_DESIGNATED_INITIALIZER;
 /// Secondary initializer for accessToken-only init.
 /// Use this when the accessToken’s JWT payload itself carries the <code>workflowId</code>
