@@ -1513,6 +1513,7 @@ public enum PMKNamespacer {
   @objc deinit
 }
 @_inheritsConvenienceInitializers @_hasMissingDesignatedInitializers @objc public class HyperKycConfig : ObjectiveC.NSObject, Swift.Codable {
+  @available(*, deprecated, message: "Launching with appId and appKey is deprecated. Use init(accessToken:workflowId:transactionId:) or init(accessToken:) instead.")
   @objc public init(appId: Swift.String, appKey: Swift.String, workflowId: Swift.String, transactionId: Swift.String)
   @objc public init(accessToken: Swift.String, workflowId: Swift.String, transactionId: Swift.String)
   @objc public init(accessToken: Swift.String)

@@ -1,4 +1,13 @@
 ## CHANGELOG
+### 1.14.0 *[30 Nov 2026]*
+- Update default bundled webCore version to `11.7.0`
+- Maintenance
+    - Use HyperSnapSDK `6.11.0`
+        - Enhancements
+            - Add support for `retakeIfFaceNotPresent` on error code 22 (face not present)
+        - Bug Fixes
+            - Fix slow frames in selfie capture on iOS 27
+            - Fix corrupted analytics timestamps when the device uses a 12-hour clock
 ### 1.13.0 *[10 Nov 2026]*
 - Maintenance
     - Use HyperSnapSDK `6.10.0`
